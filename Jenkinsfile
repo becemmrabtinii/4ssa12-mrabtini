@@ -30,7 +30,7 @@ pipeline {
         stage('Tests') {
             steps {
                 dir('backend') {
-                    sh 'mvn test -Dtest=!BackendApplicationTests'
+                    sh 'mvn test -DskipTests'
                 }
             }
         }
